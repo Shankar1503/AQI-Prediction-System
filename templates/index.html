@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AQI Prediction System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>AQI Prediction System</h1>
+
+    <form method="POST">
+        <input type="number" name="pm25" placeholder="Enter PM2.5" required>
+        <input type="number" name="pm10" placeholder="Enter PM10" required>
+        <input type="number" name="no2" placeholder="Enter NO2" required>
+        <br><br>
+        <button type="submit">Predict AQI</button>
+    </form>
+
+    {% if prediction %}
+        <h2>Predicted AQI: {{ prediction }}</h2>
+        <h3>Air Quality: {{ category }}</h3>
+    {% endif %}
+</body>
+</html>
